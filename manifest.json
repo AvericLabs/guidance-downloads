@@ -1,11 +1,11 @@
 {
   "id": "guidance",
   "name": "Guidance",
-  "version": "2.73.3",
-  "download_url": "https://github.com/AvericLabs/guidance-downloads/releases/download/v2.73.3/Guidance-Setup.exe",
+  "version": "2.74.1",
+  "download_url": "https://github.com/AvericLabs/guidance-downloads/releases/download/v2.74.1/Guidance-Setup.exe",
   "notes": [
-    "Lists now ease back when you scroll past either end.",
-    "Turn on Reduce Motion to keep lists still at the edges."
+    "Guidance is free, so the plans panel is gone from Settings.",
+    "Each Averic app now has its own price, shown in the app that sells it."
   ],
   "mac": {
     "version": "2.74.1",

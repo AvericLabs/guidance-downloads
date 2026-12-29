@@ -8,12 +8,11 @@
     "Each Averic app now has its own price, shown in the app that sells it."
   ],
   "mac": {
-    "version": "2.74.1",
-    "download_url": "https://github.com/AvericLabs/guidance-downloads/releases/download/v2.74.1/Guidance.dmg",
+    "version": "2.74.2",
+    "download_url": "https://github.com/AvericLabs/guidance-downloads/releases/download/v2.74.2/Guidance.dmg",
     "install_check_path": "/Applications/Guidance.app",
     "notes": [
-      "Guidance is free, so the plans panel is gone from Settings.",
-      "Each Averic app now has its own price, shown in the app that sells it."
+      "Guidance no longer opens to a blank window when the network is slow to answer."
     ]
   }
 }

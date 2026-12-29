@@ -7,11 +7,11 @@
     "Guidance no longer opens to a blank window when the network is slow to answer."
   ],
   "mac": {
-    "version": "2.74.2",
-    "download_url": "https://github.com/AvericLabs/guidance-downloads/releases/download/v2.74.2/Guidance.dmg",
+    "version": "2.74.3",
+    "download_url": "https://github.com/AvericLabs/guidance-downloads/releases/download/v2.74.3/Guidance.dmg",
     "install_check_path": "/Applications/Guidance.app",
     "notes": [
-      "Guidance no longer opens to a blank window when the network is slow to answer."
+      "An app that is already up to date is no longer offered the same update when Guidance opens."
     ]
   }
 }

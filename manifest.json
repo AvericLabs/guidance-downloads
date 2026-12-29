@@ -1,10 +1,10 @@
 {
   "id": "guidance",
   "name": "Guidance",
-  "version": "2.74.2",
-  "download_url": "https://github.com/AvericLabs/guidance-downloads/releases/download/v2.74.2/Guidance-Setup.exe",
+  "version": "2.74.3",
+  "download_url": "https://github.com/AvericLabs/guidance-downloads/releases/download/v2.74.3/Guidance-Setup.exe",
   "notes": [
-    "Guidance no longer opens to a blank window when the network is slow to answer."
+    "An app that is already up to date is no longer offered the same update when Guidance opens."
   ],
   "mac": {
     "version": "2.74.3",

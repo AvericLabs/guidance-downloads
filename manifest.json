@@ -1,10 +1,11 @@
 {
   "id": "guidance",
   "name": "Guidance",
-  "version": "2.74.4",
-  "download_url": "https://github.com/AvericLabs/guidance-downloads/releases/download/v2.74.4/Guidance-Setup.exe",
+  "version": "2.74.5",
+  "download_url": "https://github.com/AvericLabs/guidance-downloads/releases/download/v2.74.5/Guidance-Setup.exe",
   "notes": [
-    "The Updated recently box no longer shows old news for an app that has updated itself since."
+    "About now shows the current year, even if you leave Guidance open over New Year.",
+    "Setup now shows the new Averic wordmark."
   ],
   "mac": {
     "version": "2.74.5",

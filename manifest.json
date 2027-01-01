@@ -7,11 +7,12 @@
     "The Updated recently box no longer shows old news for an app that has updated itself since."
   ],
   "mac": {
-    "version": "2.74.4",
-    "download_url": "https://github.com/AvericLabs/guidance-downloads/releases/download/v2.74.4/Guidance.dmg",
+    "version": "2.74.5",
+    "download_url": "https://github.com/AvericLabs/guidance-downloads/releases/download/v2.74.5/Guidance.dmg",
     "install_check_path": "/Applications/Guidance.app",
     "notes": [
-      "The Updated recently box no longer shows old news for an app that has updated itself since."
+      "About now shows the current year, even if you leave Guidance open over New Year.",
+      "Setup now shows the new Averic wordmark."
     ]
   }
 }

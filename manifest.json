@@ -8,12 +8,13 @@
     "Setup now shows the new Averic wordmark."
   ],
   "mac": {
-    "version": "2.74.5",
-    "download_url": "https://github.com/AvericLabs/guidance-downloads/releases/download/v2.74.5/Guidance.dmg",
+    "version": "2.75.0",
+    "download_url": "https://github.com/AvericLabs/guidance-downloads/releases/download/v2.75.0/Guidance.dmg",
     "install_check_path": "/Applications/Guidance.app",
     "notes": [
-      "About now shows the current year, even if you leave Guidance open over New Year.",
-      "Setup now shows the new Averic wordmark."
+      "Guidance opens on a simpler Home. Search your apps, check updates, view stats or open Settings.",
+      "The activity chart shows when your apps ran over the last 30 days, including time in the background.",
+      "Open, update or install apps in one list. Installed apps show their own icons."
     ]
   }
 }

@@ -1,11 +1,12 @@
 {
   "id": "guidance",
   "name": "Guidance",
-  "version": "2.75.1",
-  "download_url": "https://github.com/AvericLabs/guidance-downloads/releases/download/v2.75.1/Guidance-Setup.exe",
+  "version": "2.76.0",
+  "download_url": "https://github.com/AvericLabs/guidance-downloads/releases/download/v2.76.0/Guidance-Setup.exe",
   "notes": [
-    "Home now checks the version of each app it finds on your computer. Older apps show an update on the first launch.",
-    "Use Search, Updates, View stats and Settings on the new Home screen."
+    "Guidance checks for updates in the background. Choose Update beside an app on Home.",
+    "Search, stats and settings open below the same four buttons.",
+    "Compare 7 or 30 days of activity. Hover over an app to manage it."
   ],
   "mac": {
     "version": "2.76.0",

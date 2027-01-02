@@ -8,13 +8,12 @@
     "A download that fails the check is refused and nothing is changed."
   ],
   "mac": {
-    "version": "2.76.1",
-    "download_url": "https://github.com/AvericLabs/guidance-downloads/releases/download/v2.76.1/Guidance.dmg",
+    "version": "2.76.2",
+    "download_url": "https://github.com/AvericLabs/guidance-downloads/releases/download/v2.76.2/Guidance.dmg",
     "install_check_path": "/Applications/Guidance.app",
     "notes": [
-      "Updating two apps at the same moment no longer stops one of them with an error.",
-      "An update replaces only its own app, so updating Slate leaves an open Slate Notes alone.",
-      "A download that stops early is refused, and the message says to try again."
+      "Guidance now checks that every download really came from Averic before it installs.",
+      "A download that fails the check is refused and nothing is changed."
     ]
   }
 }

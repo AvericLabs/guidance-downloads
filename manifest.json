@@ -1,11 +1,11 @@
 {
   "id": "guidance",
   "name": "Guidance",
-  "version": "2.76.2",
-  "download_url": "https://github.com/AvericLabs/guidance-downloads/releases/download/v2.76.2/Guidance-Setup.exe",
+  "version": "2.76.3",
+  "download_url": "https://github.com/AvericLabs/guidance-downloads/releases/download/v2.76.3/Guidance-Setup.exe",
   "notes": [
-    "Guidance now checks that every download really came from Averic before it installs.",
-    "A download that fails the check is refused and nothing is changed."
+    "Guidance no longer signs you out on its own. Two parts of it could renew your sign-in at the same moment, and that ended it on every Averic app.",
+    "Sign out now works with no connection."
   ],
   "mac": {
     "version": "2.76.3",
